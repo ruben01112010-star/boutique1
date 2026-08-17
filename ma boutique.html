@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ma boutique</title>
+
+    <style>
+        body {
+            background-color: #222;
+            color: white;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        .produit {
+            background-color: #333;
+            width: 300px;
+            margin: 30px auto;
+            padding: 20px;
+            border-radius: 15px;
+        }
+
+        .produit img {
+            width: 250px;
+        }
+
+        button {
+            font-size: 20px;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>🛒 Ma boutique</h1>
+
+    <div class="produit">
+        <img src="image.jpg">
+
+        <h2>Mon produit</h2>
+
+        <p>Prix : 10 €</p>
+
+        <button onclick="acheter()">Acheter</button>
+    </div>
+
+    <script>
+        function acheter() {
+            alert("Produit ajouté !");
+        }
+    </script>
+
+</body>
+</html>
